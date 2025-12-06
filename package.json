@@ -1,0 +1,26 @@
+{
+  "name": "shaderforge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShaderForge - Interactive 3D Graphics Learning Platform",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:api & npm run dev:web",
+    "dev:web": "npm run dev -w @shaderforge/web",
+    "dev:api": "npm run dev -w @shaderforge/api",
+    "build": "npm run build -w @shaderforge/web && npm run build -w @shaderforge/api",
+    "build:web": "npm run build -w @shaderforge/web",
+    "build:api": "npm run build -w @shaderforge/api",
+    "setup": "npm install && npm run setup -w @shaderforge/api",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules"
+  },
+  "keywords": ["threejs", "webgl", "3d", "graphics", "learning", "education", "shaders"],
+  "author": "Rafael Murad",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

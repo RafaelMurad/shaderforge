@@ -1,0 +1,30 @@
+{
+  "name": "@shaderforge/web",
+  "version": "2.0.0",
+  "description": "Three.js Learning Platform - Master 3D graphics with guided lessons and exercises",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "@fingerprintjs/fingerprintjs": "^4.5.1",
+    "@types/three": "^0.181.0",
+    "gl-matrix": "^3.4.3",
+    "gsap": "^3.13.0",
+    "marked": "^17.0.1",
+    "monaco-editor": "^0.55.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.5",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8",
+    "vite-plugin-monaco-editor": "^1.1.0"
+  }
+}
